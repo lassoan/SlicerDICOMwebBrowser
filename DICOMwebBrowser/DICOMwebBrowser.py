@@ -737,7 +737,7 @@ Disable if data is added or removed from the database."""
           continue
         selectedCollection = self.serverUrl
         selectedPatient = ""  # TODO
-        selectedStudy = self.selectedStudyInstanceUID
+        selectedStudy = self.seriesInstanceUIDWidgets[widgetIndex].data(self.seriesItemStudyInstanceUIDRole)
         selectedSeriesInstanceUID = self.seriesInstanceUIDWidgets[widgetIndex].text()
         allSelectedSeriesUIDs.append(selectedSeriesInstanceUID)
         self.selectedSeriesNicknamesDic[selectedSeriesInstanceUID] = "{0} - {1} - {2}".format(selectedPatient, self.selectedStudyRow + 1, widgetIndex + 1)

@@ -863,7 +863,7 @@ Disable if data is added or removed from the database."""
           sopInstanceUid = retrievedInstance.SOPInstanceUID
           fileName = downloadFolderPath + hashlib.md5(sopInstanceUid.encode()).hexdigest() + '.dcm'
           if not os.path.isfile(fileName) or not self.useCacheFlag:
-            pydicom.filewriter.write_file(fileName, retrievedInstance)
+            pydicom.dcmwrite(fileName, retrievedInstance)
 
         self.clearStatus()
 

@@ -233,7 +233,7 @@ Disable if data is added or removed from the database."""
 
     studiesSelectOptionsWidget = qt.QWidget()
     studiesSelectOptionsLayout = qt.QHBoxLayout(studiesSelectOptionsWidget)
-    studiesSelectOptionsLayout.setMargin(0)
+    studiesSelectOptionsLayout.setContentsMargins(0, 0, 0, 0)
     studiesVBoxLayout2.addWidget(studiesSelectOptionsWidget)
     studiesSelectLabel = qt.QLabel('Select:')
     studiesSelectOptionsLayout.addWidget(studiesSelectLabel)
@@ -253,7 +253,7 @@ Disable if data is added or removed from the database."""
     studiesSelectOptionsLayout.addWidget(self.studiesFilter)
     studiesVBoxLayout1.setSpacing(0)
     studiesVBoxLayout2.setSpacing(0)
-    studiesVBoxLayout1.setMargin(0)
+    studiesVBoxLayout1.setContentsMargins(0, 0, 0, 0)
     studiesVBoxLayout2.setContentsMargins(7, 3, 7, 7)
 
     #
@@ -291,7 +291,7 @@ Disable if data is added or removed from the database."""
     seriesSelectOptionsWidget = qt.QWidget()
     seriesSelectOptionsLayout = qt.QHBoxLayout(seriesSelectOptionsWidget)
     seriesVBoxLayout2.addWidget(seriesSelectOptionsWidget)
-    seriesSelectOptionsLayout.setMargin(0)
+    seriesSelectOptionsLayout.setContentsMargins(0, 0, 0, 0)
     seriesSelectLabel = qt.QLabel('Select:')
     seriesSelectOptionsLayout.addWidget(seriesSelectLabel)
     self.seriesSelectAllButton = qt.QPushButton('All')
@@ -304,7 +304,7 @@ Disable if data is added or removed from the database."""
     seriesSelectOptionsLayout.addWidget(self.seriesSelectNoneButton)
     seriesVBoxLayout1.setSpacing(0)
     seriesVBoxLayout2.setSpacing(0)
-    seriesVBoxLayout1.setMargin(0)
+    seriesVBoxLayout1.setContentsMargins(0, 0, 0, 0)
     seriesVBoxLayout2.setContentsMargins(7, 3, 7, 7)
 
     seriesSelectOptionsLayout.addStretch(1)
@@ -350,7 +350,7 @@ Disable if data is added or removed from the database."""
     self.statusFrame = qt.QFrame()
     browserWidgetLayout.addWidget(self.statusFrame)
     statusHBoxLayout = qt.QHBoxLayout(self.statusFrame)
-    statusHBoxLayout.setMargin(0)
+    statusHBoxLayout.setContentsMargins(0, 0, 0, 0)
     statusHBoxLayout.setSpacing(0)
     self.statusLabel = qt.QLabel('')
     statusHBoxLayout.addWidget(self.statusLabel)

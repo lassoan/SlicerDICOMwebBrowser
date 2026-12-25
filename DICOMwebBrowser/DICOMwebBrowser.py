@@ -82,7 +82,7 @@ class DICOMwebBrowserWidget(ScriptedLoadableModuleWidget):
 
     if not os.path.exists(self.cachePath):
       os.makedirs(self.cachePath)
-    self.useCacheFlag = True
+    self.useCacheFlag = False
 
     self.studyFilterUpdateTimer = qt.QTimer()
     self.studyFilterUpdateTimer.setSingleShot(True)
@@ -198,7 +198,7 @@ the browser will use cached server responses and on further calls would populate
 Disable if data is added or removed from the database."""
 
     serverFormLayout.addWidget(self.useCacheCeckBox)
-    self.useCacheCeckBox.setCheckState(True)
+    self.useCacheCeckBox.setCheckState(False)
     self.useCacheCeckBox.setTristate(False)
     #logoLabelText = "<img src='" + self.resourcePath('Icons/DICOMwebBrowser.png') + "'>"
     #self.logoLabel = qt.QLabel(logoLabelText)
